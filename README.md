@@ -1,6 +1,6 @@
 # Crypto Misuse Detection Directory
 
-> Last updated: Nov 9, 2026
+> Last updated: Nov 25, 2026
 
 Tools, papers, benchmarks, and resources regarding cryptographic-API misuse detection.
 
@@ -106,6 +106,7 @@ Open an issue or PR if you'd like to contribute; revisions and additions are wel
 - **[Advancing Cryptographic Implementation Security through Expert-Driven CoT-RAG Architecture](https://ieeexplore.ieee.org/abstract/document/11619436)** (ICBASE 2026)
 - **[From Hallucination to Precision: Enhancing LLM Detection of Python Cryptographic API Misuses with Chain-of-Thought Prompting](https://ieeexplore.ieee.org/abstract/document/11582031)** (CSCWD 2026) — [artifact](https://github.com/feibaoBob/LLM-based_CAMD)
 - **[CryptoGPT — Beyond Static Pattern Matching? Rethinking Automatic Cryptographic API Misuse Detection in the Era of LLMs](https://arxiv.org/abs/2407.16576)** (ISSTA 2025) — [artifact](https://github.com/CryptoGPT-online/CryptoGPT-online.github.io)
+- **[ZeroFalse: Improving Precision in Static Analysis with LLMs](https://arxiv.org/abs/2510.02534)** (2025) — [artifact](https://github.com/mhsniranmanesh/ZeroFalse)
 - **[Semgrep Assistant: AI Autotriage](https://semgrep.dev/blog/2025/building-an-appsec-ai-that-security-researchers-agree-with-96-of-the-time/)** (2025)
 - **[CRYPTBARA](https://ssp.korea.ac.kr/assets/papers/ASE25.pdf)** (ASE 2025) — [code](https://github.com/choseogyeong/CRYPTBARA)
 - **[CryptoScope: Utilizing Large Language Models for Automated Cryptographic Logic Vulnerability Detection](http://arxiv.org/abs/2508.11599)** (2025)
